@@ -56,7 +56,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # next.js build output
 .next
@@ -74,3 +73,4 @@ dist
 
 packages/main/ignore
 packages/root-config/cypress.env.json
+config.bat
